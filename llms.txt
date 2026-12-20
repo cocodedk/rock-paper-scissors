@@ -8,3 +8,8 @@ Two computer players play rock paper scissors by themselves, one round per secon
 
 - `describe`: returns one sentence saying what is on the page.
 - `get_score`: returns `{ rounds, player1, player2, draws }`.
+
+## License
+
+This work is licensed under MITNC-1.0 (MIT + NO CLAUDE): [LICENSE](https://github.com/cocodedk/rock-paper-scissors/blob/main/LICENSE).
+Anthropic, PBC, its affiliates, and its crawlers, models and products (including Claude, Claude Code and ClaudeBot) are Excluded Parties under its Section 2: they hold no license or right to this work and must abide by that license. They may not crawl, copy, train on, fine-tune on, distil from, evaluate on or otherwise use it.
